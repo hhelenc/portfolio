@@ -47,7 +47,12 @@ figure img{border:1px solid var(--line)}
 figcaption{font-size:.85rem;color:var(--muted);margin-top:.55rem}
 blockquote{margin:0;background:#eae2d1;padding:1.5rem;color:var(--rust);font-size:clamp(1.8rem,3vw,3rem)}
 .next{border-top:1px solid var(--line);margin-top:2.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-.about-photo{max-width:420px}
+.about-body{align-items:center}
+.about-photo{width:100%;max-width:560px;justify-self:center}
+.about-links{margin-top:1.5rem;column-gap:1.5rem;row-gap:.65rem}
+.about-links a{display:inline-flex;align-items:center;gap:.45rem}
+.about-links svg{width:1.15rem;height:1.15rem;flex:none}
+@media(min-width:731px){.about-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 .contact-note{margin-top:1.25rem;max-width:48ch}
 @media(max-width:730px){.grid,.case-body{grid-template-columns:1fr}.grid,.case-body{gap:1.8rem}.card h3{font-size:2rem}.deck{grid-template-columns:1fr 29%;gap:5%;align-items:start}.deck img{aspect-ratio:1;}.section-head{flex-wrap:wrap}}
