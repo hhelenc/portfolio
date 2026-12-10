@@ -86,4 +86,4 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 .experience-entry .meta{margin-top:.4rem}
 @media(max-width:620px){.experience-entry{grid-template-columns:1fr;gap:.45rem}}
 
-.teaser{margin-bottom:1.25rem}.teaser h2{font-size:1.85rem;margin-bottom:.6rem}.teaser iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);background:var(--ink)}.teaser p{margin-top:.55rem;font-size:.9rem}
+.teaser{margin-bottom:1.25rem}.teaser h2{font-size:1.85rem;margin-bottom:.6rem}.teaser iframe{display:block;width:100%;max-width:22rem;aspect-ratio:9/16;border:1px solid var(--line);background:var(--ink)}.teaser p{margin-top:.55rem;font-size:.9rem}
