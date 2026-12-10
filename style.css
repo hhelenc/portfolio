@@ -93,3 +93,25 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 .deck>div{align-self:center;padding:1.65rem 0 2.8rem}
 .deck img.hero-portrait{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;align-self:end}
 @media(max-width:730px){.deck{grid-template-columns:1fr;gap:0}.deck>div{padding-bottom:1.25rem}.deck img.hero-portrait{width:min(78%,22rem);justify-self:center}}
+
+@media(min-width:731px){.about-body{gap:0}.about-body .prose{padding-right:12%}.about-body .about-photo{width:90%;max-width:504px;justify-self:start}}
+@media(max-width:730px){.about-body .about-photo{width:90%;max-width:504px}}
+.case-reader{margin-top:1.6rem}
+.case-reader [hidden]{display:none}
+.case-chapters,.case-pager{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.case-chapters{margin-bottom:.8rem}
+.case-chapters button,.case-pager button{font:inherit;font-weight:600;color:var(--rust);background:transparent;border:1px solid var(--line);padding:.45rem .7rem;cursor:pointer}
+.case-chapters button[aria-current],.case-chapters button:hover,.case-pager button:hover{background:var(--project-bg,var(--rust));color:var(--project-text,#fff)}
+.case-pager button[aria-disabled=true]{opacity:.48;cursor:default}
+.case-pager{margin-top:.9rem;justify-content:space-between}
+.case-pager span{font-size:.85rem;color:var(--muted)}
+.case-sheets{perspective:1300px}
+.case-sheet{background:color-mix(in srgb,var(--paper) 82%,white);border:1px solid var(--line);box-shadow:2px 3px 0 color-mix(in srgb,var(--line) 65%,transparent);padding:clamp(1rem,4vw,3rem);transform-origin:left center;margin-bottom:.85rem}
+.case-sheet .prose{max-width:68ch}
+.case-sheet .case-visuals{max-width:980px;margin-inline:auto}
+.case-sheet .teaser,.case-sheet .recognition{max-width:44rem}
+.case-sheet.turn-forward{animation:page-forward .42s ease-out}
+.case-sheet.turn-back{transform-origin:right center;animation:page-back .42s ease-out}
+@keyframes page-forward{from{transform:rotateY(-24deg);opacity:.45}to{transform:rotateY(0);opacity:1}}
+@keyframes page-back{from{transform:rotateY(24deg);opacity:.45}to{transform:rotateY(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){.case-sheet.turn-forward,.case-sheet.turn-back{animation:none}}
