@@ -16,7 +16,7 @@ nav a{font-size:.9rem}
 [aria-current=page]{color:var(--rust);font-weight:bold}
 .kicker,.meta{font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:700}
 .hero{padding:2.4rem 0 2.8rem;border-bottom:1px solid var(--line)}
-.hero h1{font-weight:400;font-size:clamp(3.6rem,13.1vw,12rem);color:var(--rust);margin:.25rem 0 1.55rem;line-height:.87;letter-spacing:-.087em}
+.hero h1{font-weight:700;font-size:clamp(3.6rem,13.1vw,12rem);color:var(--rust);margin:.25rem 0 1.55rem;line-height:.87;letter-spacing:-.087em}
 .deck{display:grid;grid-template-columns:1fr minmax(145px,24%);gap:8%;align-items:end;border-top:1px solid var(--line);padding-top:1.65rem}
 .tagline{font-size:clamp(2rem,4.4vw,4.5rem);max-width:16ch}
 .deck p:not(.tagline){max-width:46ch;margin:1rem 0 1.4rem;color:var(--muted)}
