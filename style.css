@@ -15,7 +15,7 @@ nav a{font-size:.9rem}
 [aria-current=page]{color:var(--rust);font-weight:bold}
 .kicker,.meta{font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:700}
 .hero{padding:2.4rem 0 2.8rem;border-bottom:1px solid var(--line)}
-.hero h1{font-size:clamp(3.6rem,13.1vw,12rem);color:var(--rust);margin:.25rem 0 1.55rem;line-height:.87;letter-spacing:-.087em}
+.hero h1{font-weight:400;font-size:clamp(3.6rem,13.1vw,12rem);color:var(--rust);margin:.25rem 0 1.55rem;line-height:.87;letter-spacing:-.087em}
 .deck{display:grid;grid-template-columns:1fr minmax(145px,24%);gap:8%;align-items:end;border-top:1px solid var(--line);padding-top:1.65rem}
 .tagline{font-size:clamp(2rem,4.4vw,4.5rem);max-width:16ch}
 .deck p:not(.tagline){max-width:46ch;margin:1rem 0 1.4rem;color:var(--muted)}
@@ -53,3 +53,12 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 @media(max-width:730px){.grid,.case-body{grid-template-columns:1fr}.grid,.case-body{gap:1.8rem}.card h3{font-size:2rem}.deck{grid-template-columns:1fr 29%;gap:5%;align-items:start}.deck img{aspect-ratio:1;}.section-head{flex-wrap:wrap}}
 @media(max-width:420px){header{align-items:flex-start;flex-direction:column;gap:.4rem}.deck{grid-template-columns:1fr}.deck img{display:none}.hero h1{font-size:14.5vw}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Case titles echo each brand’s lettering with system fonts. */
+.title-dicks{font-family:Impact,"Arial Black",Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.025em}
+.title-dicks .brand-secondary{display:block;font:800 .42em/1.2 Arial,sans-serif;letter-spacing:.07em;margin-top:.22em}
+.title-capital{font-family:Arial,Helvetica,sans-serif;font-weight:700;font-style:italic;letter-spacing:-.055em}
+.title-bionic{font-family:"Arial Black",Impact,Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.025em}
+.culture{display:grid;place-items:center;background:#313a30;color:var(--paper);text-align:center}
+.culture strong{font:700 clamp(1.6rem,3.3vw,3.5rem)/.95 Georgia,serif;letter-spacing:-.04em}
+@media(min-width:731px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
