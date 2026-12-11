@@ -188,3 +188,6 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 .case-strategy-creative .case-creative .story-grid,
 .case-strategy-creative .case-creative .bionic-creatives{display:grid}
 .case-strategy-creative .case-creative .teaser iframe{width:calc(min(100%,22rem) * var(--creative-scale,1))}
+
+.theme-rold .case-creative .case-visuals > p{margin-top:-.65rem;line-height:1.35}
+.theme-rold .case-creative > .contact-note{margin-top:.35rem;line-height:1.35}
