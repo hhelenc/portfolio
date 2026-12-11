@@ -187,7 +187,23 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 }
 .case-strategy-creative .case-creative .story-grid,
 .case-strategy-creative .case-creative .bionic-creatives{display:grid}
-.case-strategy-creative .case-creative .teaser iframe{width:calc(min(100%,22rem) * var(--creative-scale,1))}
+.teaser-player{
+  position:relative;
+  width:calc(min(100%,22rem) * var(--creative-scale,1));
+  aspect-ratio:9/16;
+  overflow:hidden;
+  outline:1px solid var(--line);
+}
+.teaser-player iframe{
+  position:absolute;
+  inset:0;
+  width:480px;
+  max-width:none;
+  height:calc(480px * 16 / 9);
+  border:0;
+  transform-origin:top left;
+  transform:scale(var(--teaser-player-scale,1));
+}
 
 .theme-rold .case-creative .case-visuals > p{margin-top:-.65rem;line-height:1.35}
 .theme-rold .case-creative > .contact-note{margin-top:.35rem;line-height:1.35}
