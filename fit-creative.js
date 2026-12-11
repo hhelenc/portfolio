@@ -36,3 +36,12 @@ if (layout) {
   document.fonts.ready.then(scheduleFit);
   scheduleFit();
 }
+
+const teaserPlayer = document.querySelector(".teaser-player");
+
+if (teaserPlayer) {
+  const iframe = teaserPlayer.querySelector("iframe");
+  new ResizeObserver(([entry]) => {
+    teaserPlayer.style.setProperty("--teaser-player-scale", entry.contentRect.width / iframe.offsetWidth);
+  }).observe(teaserPlayer);
+}
