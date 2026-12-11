@@ -167,7 +167,7 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
   display:grid;
   grid-template-columns:minmax(0,1fr) minmax(0,1fr);
   gap:clamp(1.5rem,5vw,4rem);
-  align-items:end;
+  align-items:start;
   border-top:1px solid var(--line);
   padding-block:clamp(1.6rem,4vw,3rem);
 }
@@ -178,3 +178,13 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
   .case-strategy-creative > .case-creative{border-top:1px solid var(--line);padding-top:1.6rem}
 }
 @media(max-width:620px){.case-strategy-creative .bionic-creatives{grid-template-columns:1fr}}
+
+.case-strategy-creative .case-creative .case-visuals > figure > a,
+.case-strategy-creative .case-creative .story-grid,
+.case-strategy-creative .case-creative .bionic-creatives{
+  display:block;
+  width:calc(100% * var(--creative-scale,1));
+}
+.case-strategy-creative .case-creative .story-grid,
+.case-strategy-creative .case-creative .bionic-creatives{display:grid}
+.case-strategy-creative .case-creative .teaser iframe{width:calc(min(100%,22rem) * var(--creative-scale,1))}
