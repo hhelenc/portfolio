@@ -140,3 +140,25 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 .contact-details{min-width:0;padding-bottom:.35rem;text-align:left}
 .contact-details .lede{margin:0}
 @media(max-width:760px){.contact-layout{grid-template-columns:1fr}.contact-wrap .contact-layout h1{font-size:clamp(3rem,18vw,8rem)}}
+
+.case-header-grid{grid-template-columns:minmax(0,1fr) minmax(0,45%);gap:clamp(.75rem,2vw,2rem)}
+.case-header-grid .insight-thumbnail{
+  --image-fade:linear-gradient(to right,transparent 0%,rgb(0 0 0 / 25%) 11%,black 34%);
+  aspect-ratio:1.65;
+  background:transparent;
+}
+.case-header-grid .insight-thumbnail img,.case-header-grid .insight-thumbnail::after{mask-image:var(--image-fade)}
+.case-header-grid .insight-thumbnail img{object-position:center 43%}
+.case-header-grid .thumbnail-insight{
+  margin-left:22%;
+  background:none;
+  padding:clamp(.7rem,2vw,1.4rem);
+  font-size:clamp(1.1rem,2.1vw,1.65rem);
+  text-shadow:0 1px 3px #1c1010,0 0 10px #1c1010,0 0 18px #1c1010;
+}
+.theme-capital .case-header-grid .insight-thumbnail img{object-position:center 48%}
+.theme-bionic .case-header-grid .insight-thumbnail img{object-position:center 36%}
+@media(max-width:730px){
+  .case-header-grid{grid-template-columns:1fr}
+  .case-header-grid .insight-thumbnail{width:100%;max-width:32rem;justify-self:end}
+}
