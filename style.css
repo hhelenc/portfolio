@@ -227,3 +227,5 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
   .case-creative .capital-stills,.case-creative .teaser-player,
   .case-creative > .contact-note{margin-inline-start:auto}
 }
+
+.case-evidence .trends-chart{margin:1rem 0 1.2rem}.trends-chart a{display:block}.trends-chart img{height:auto}.trends-chart figcaption{margin-top:.55rem}
