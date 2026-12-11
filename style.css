@@ -122,7 +122,20 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 @media(max-width:730px){.deck img.hero-portrait{width:min(62.4%,17.6rem);justify-self:center}}
 .case-header-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(7rem,24vw,17rem);gap:clamp(1rem,4vw,3rem);align-items:center}
 .case-thumbnail{display:block;width:100%;aspect-ratio:1;object-fit:cover}
-.strategy-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.25rem,6vw,5rem)}
-.strategy-emphasis{color:var(--strategy-accent,var(--rust))}
-.theme-bionic{--strategy-accent:#705116}
-@media(max-width:630px){.strategy-columns{grid-template-columns:1fr;gap:1.8rem}.case-header-grid{grid-template-columns:1fr}.case-thumbnail{max-width:13rem}}
+@media(max-width:630px){.case-header-grid{grid-template-columns:1fr}.case-thumbnail{max-width:13rem}}
+
+.insight-thumbnail{position:relative;display:grid;aspect-ratio:1.7;overflow:hidden;background:#4f2927;isolation:isolate}
+.case-header-grid{grid-template-columns:minmax(0,1fr) clamp(12rem,26vw,19rem)}
+.case-header-grid .insight-thumbnail{aspect-ratio:1}
+.insight-thumbnail img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.insight-thumbnail::after{content:"";position:absolute;inset:0;background:rgb(73 21 17 / 40%);pointer-events:none}
+.thumbnail-insight,.card p.thumbnail-insight{position:relative;z-index:1;align-self:end;color:#fff;margin:0;padding:clamp(.75rem,2vw,1.5rem);font:400 clamp(1.12rem,2.15vw,1.75rem)/1.16 "Hedvig Letters Serif",Georgia,serif;text-shadow:0 1px 3px #210706,0 0 10px #210706;background:linear-gradient(transparent,rgb(29 9 8 / 78%))}
+.thumbnail-insight span{display:block;margin-bottom:.35rem;font:700 .75rem/1.2 "Instrument Sans",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.case-tab-columns{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(1.25rem,5vw,4rem);align-items:start}
+.case-evidence{border-inline-start:1px solid var(--line);padding-inline-start:clamp(1rem,3vw,2.25rem)}
+.case-evidence h2,.case-creative h2{font-size:1.85rem}
+.case-evidence .meta{margin:1rem 0 .15rem;color:var(--rust)}
+.case-creative .story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.case-creative .bionic-creatives{grid-template-columns:1fr}
+@media(max-width:730px){.case-tab-columns{grid-template-columns:1fr}.case-evidence{border-inline-start:0;border-top:1px solid var(--line);padding:1rem 0 0}}
+@media(max-width:630px){.case-header-grid{grid-template-columns:1fr}.case-header-grid .insight-thumbnail{max-width:18rem}}
