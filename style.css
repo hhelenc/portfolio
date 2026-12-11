@@ -229,3 +229,15 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 }
 
 .case-evidence .trends-chart{margin:1rem 0 1.2rem}.trends-chart a{display:block}.trends-chart img{height:auto}.trends-chart figcaption{margin-top:.55rem}
+
+.case-research{margin-block-start:clamp(1.5rem,4vw,3rem);border-top:1px solid var(--line);padding-block-start:1.25rem}
+.case-research > h2{font-size:clamp(2.4rem,5vw,4rem);color:var(--rust);margin-bottom:1.25rem}
+.research-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0 0 1.65rem}
+.research-counts div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:.35rem;border-bottom:1px solid var(--line);padding:0 0 .9rem}
+.research-counts dd{font:400 clamp(2.25rem,5vw,4rem)/1 "Hedvig Letters Serif",Georgia,serif;color:var(--rust);margin:0}
+.research-methods,.research-findings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem clamp(1.25rem,4vw,3rem)}
+.research-methods h3{font-size:1.4rem;margin-bottom:.3rem}
+.research-findings{margin-top:1.6rem;border-top:1px solid var(--line);padding-top:1.2rem;align-items:start}
+.research-findings .research-methods{grid-template-columns:1fr}
+.research-findings .trends-chart{margin:0}
+@media(max-width:640px){.research-counts,.research-methods,.research-findings{grid-template-columns:1fr}}
