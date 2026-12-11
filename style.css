@@ -207,3 +207,13 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 
 .theme-rold .case-creative .case-visuals > p{margin-top:-.65rem;line-height:1.35}
 .theme-rold .case-creative > .contact-note{margin-top:.35rem;line-height:1.35}
+
+.case-creative > .contact-note{margin-top:.35rem;line-height:1.35}
+.case-creative figcaption{margin-top:.35rem;line-height:1.35}
+.case-strategy-creative .case-creative .dicks-story-grid{
+  width:calc(87% * var(--creative-scale,1));
+  gap:clamp(.75rem,1.35vw,1.25rem);
+}
+.capital-media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(.6rem,1.5vw,1.1rem);align-items:start}
+.capital-media .capital-stills{width:calc(100% * var(--creative-scale,1));margin:0}
+@media(max-width:460px){.capital-media{grid-template-columns:1fr}.capital-stills{max-width:22rem}}
