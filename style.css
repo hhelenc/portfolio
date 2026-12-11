@@ -162,3 +162,19 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
   .case-header-grid{grid-template-columns:1fr}
   .case-header-grid .insight-thumbnail{width:100%;max-width:32rem;justify-self:end}
 }
+
+.case-content > .case-strategy-creative{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(1.5rem,5vw,4rem);
+  align-items:end;
+  border-top:1px solid var(--line);
+  padding-block:clamp(1.6rem,4vw,3rem);
+}
+.case-strategy-creative > .case-sheet{min-width:0;margin:0}
+.case-strategy-creative .bionic-creatives{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
+@media(max-width:730px){
+  .case-content > .case-strategy-creative{grid-template-columns:1fr}
+  .case-strategy-creative > .case-creative{border-top:1px solid var(--line);padding-top:1.6rem}
+}
+@media(max-width:620px){.case-strategy-creative .bionic-creatives{grid-template-columns:1fr}}
