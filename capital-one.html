@@ -24,9 +24,14 @@
   --recommendation-gap: clamp(1.25rem, 4vw, 3rem);
   column-gap: var(--recommendation-gap);
 }
-.research-recommendations #our-findings {
+.research-recommendation-headings {
   grid-column: 1 / -1;
-  font-size: 1.85rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--recommendation-gap);
+}
+.research-recommendation-headings h3 {
+  font-size: clamp(1.2rem, 4vw, 1.85rem);
 }
 .research-recommendations section h3 {
   font-size: 1.4rem;
@@ -35,7 +40,6 @@
 .research-recommendation {
   position: relative;
   align-self: center;
-  font-style: italic;
 }
 .research-recommendation::before {
   content: "";
@@ -62,7 +66,10 @@
   <div class="prose"><section><h2>Context</h2><p>Your first bank might be the one your parents picked. Your first credit card is a chance to choose for yourself. So how could a bank show up in the stories young adults already want to watch?</p></section></div>
   <div class="prose"><section><h2>About the Client</h2><p>Capital One offers credit cards, checking and savings accounts, and other banking services. It also operates Capital One Cafés, where people can grab a coffee and get help with banking.</p></section></div>
 </div><section class="case-research" aria-labelledby="research-heading"><h2 id="research-heading">Research</h2><dl class="research-counts"><div><dt>Qualtrics survey responses</dt><dd>158</dd></div><div><dt>In-depth interviews</dt><dd>10</dd></div><div><dt>as many respondents showed interest in ads highlighting everyday value over general brand messaging.</dt><dd>Nearly 2x</dd></div></dl><div class="research-methods"><section><h3>Qualtrics survey</h3><p>We asked U.S. students and young professionals ages 18–24 how they chose banks and credit cards, what they knew about each brand, and what might make them switch.</p></section><section><h3>In-depth interviews</h3><p>We spoke with Boston-area students and young professionals about their banking experiences, reasons for choosing a provider, and the advertising they remembered.</p></section><section><h3>Competitive audit</h3><p>We compared Capital One and Bank of America across positioning, target audiences, product offerings, and campaigns.</p></section><section><h3>Social listening and search</h3><p>We reviewed discussions about fees, rewards, and brand experiences, and used Google Trends to compare search interest around campaigns.</p></section></div><div class="research-findings research-recommendations">
-  <h3 id="our-findings">Our Findings</h3>
+  <div class="research-recommendation-headings">
+    <h3 id="our-findings">Our Findings</h3>
+    <h3>Recommendations</h3>
+  </div>
   <section><h3>1. Brand Positioning and Consumer Perceptions</h3><p>Both banks were trusted, but Capital One felt more relevant to young adults in our sample, who were still unsure how it fit their own financial lives.</p></section>
   <p class="research-recommendation">Connect Capital One’s offerings to everyday needs and changing responsibilities so young adults can see where the brand fits into their financial lives.</p>
   <section><h3>2. Understand Financial Provider Selection</h3><p>Family recommendations often shaped the first bank choice, while fees, rewards, and spending habits mattered more when young adults chose products for themselves.</p></section>
