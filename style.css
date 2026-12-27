@@ -236,8 +236,9 @@ footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted)}
 .research-counts div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:.35rem;border-bottom:1px solid var(--line);padding:0 0 .9rem}
 .research-counts dd{font:400 clamp(2.25rem,5vw,4rem)/1 "Hedvig Letters Serif",Georgia,serif;color:var(--rust);margin:0}
 .research-methods,.research-findings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem clamp(1.25rem,4vw,3rem)}
-.research-methods h3,
-.case-sheet[aria-labelledby="creative-brief"] .prose section > h2{font-size:1.4rem;margin-bottom:.3rem}
+.research-methods h3{font-size:1.4rem;margin-bottom:.3rem}
+.creative-brief-methods{grid-template-columns:1fr;margin-top:1.25rem}
+.prose .creative-brief-methods section+section{margin-top:0}
 .research-findings{margin-top:1.6rem;border-top:1px solid var(--line);padding-top:1.2rem;align-items:start}
 .research-findings .research-methods{grid-template-columns:1fr}
 .research-findings .trends-chart{margin:0}
