@@ -20,8 +20,12 @@
 .case-awards span {
   font-size: .75rem;
 }
+.research-recommendations {
+  --recommendation-gap: clamp(1.25rem, 4vw, 3rem);
+  column-gap: var(--recommendation-gap);
+}
 .research-recommendations #our-findings {
-  grid-column: 2;
+  grid-column: 1 / -1;
   font-size: 1.85rem;
 }
 .research-recommendations section h3 {
@@ -29,11 +33,23 @@
   margin-bottom: .3rem;
 }
 .research-recommendation {
+  position: relative;
   align-self: center;
+  font-style: italic;
+}
+.research-recommendation::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  inset-inline-end: calc(100% + .4rem);
+  width: calc(var(--recommendation-gap) - .8rem);
+  border-top: 1px solid var(--line);
 }
 @media (max-width: 640px) {
-  .research-recommendations #our-findings {
-    grid-column: 1;
+  .research-recommendation::before {
+    top: -.65rem;
+    inset-inline-start: 0;
+    width: 2rem;
   }
 }
 </style>
